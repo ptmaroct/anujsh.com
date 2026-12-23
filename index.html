@@ -304,16 +304,10 @@
                 </li>
             </ul>
         </section>
-        <section class="invite reveal" aria-label="Daily digests">
-            <p class="invite-line">
-                <span class="invite-clause">Would you like to read <a href="/news" class="invite-link invite-link--paper" aria-label="My daily Hacker News digest at /news"><span class="invite-link-label">my newspaper</span></a><span class="invite-q">?</span></span>
-                <span class="invite-clause">Or just <a href="/happy" class="invite-link invite-link--bright" aria-label="My daily wholesome digest at /happy"><span class="invite-link-label">the happy parts</span></a><span class="invite-q">?</span></span>
-            </p>
-        </section>
     </main>
 
     <footer class="footer">
-        <p>© 2026 Anuj Sharma.</p>
+        <p>© <span id="year">2026</span> Anuj Sharma.</p><script>document.getElementById("year").textContent=new Date().getFullYear();</script>
     </footer>
 
     <div class="resume-modal" id="resumeModal" role="dialog" aria-modal="true" aria-label="Résumé preview" aria-hidden="true">
